@@ -1,4 +1,4 @@
-def TextToNumber(Text):    #This does not support the " character.
+def TextToNumber(Text):    #This does not support the " character and the text can not begin with 0.
     Number = ""
     for i in range(len(Text)):
         if Text[i] == "1":
