@@ -2,7 +2,7 @@ from fractions import Fraction
 import time
 
 
-def TextToNumber(Text):    #This does not support the " character and text can not begin with 0.
+def TextToNumber(Text):    #The text can not begin with 0.
     Number = ""
     for i in range(len(Text)):
         if Text[i] == "1":
@@ -197,7 +197,7 @@ def TextToNumber(Text):    #This does not support the " character and text can n
             Number += "95"
         elif Text[i] == "µ":
             Number += "96"
-        elif Text[i] == "‡":
+        elif Text[i] == '"':
             Number += "97"
         elif Text[i] == " ":
             Number += "98"
@@ -415,7 +415,7 @@ def NumberToText(Number):
                 elif Number[i * 2 + 1] == "6":
                     Text += "µ"
                 elif Number[i * 2 + 1] == "7":
-                    Text += "‡"
+                    Text += '"'
                 elif Number[i * 2 + 1] == "8":
                     Text += " "
                 elif Number[i * 2 + 1] == "9":
